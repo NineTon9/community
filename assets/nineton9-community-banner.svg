@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+  <title id="title">NineTon9 Community</title>
+  <desc id="description">Engineer the Extraordinary. Build with purpose. Engineer with precision. Grow together.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#101923"/>
+      <stop offset="1" stop-color="#123e69"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#e1f4ff"/>
+      <stop offset=".52" stop-color="#8ec6e7"/>
+      <stop offset="1" stop-color="#a5c7df"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#background)"/>
+  <g fill="none" stroke="#48b8ed" stroke-width="1.5" opacity=".3">
+    <path d="M0 54h160l76 76h94M0 246h160l76-76h94M1200 54h-160l-76 76h-94M1200 246h-160l-76-76h-94"/>
+    <circle cx="330" cy="130" r="4" fill="#48b8ed"/>
+    <circle cx="870" cy="170" r="4" fill="#48b8ed"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <text x="600" y="61" fill="#85cfff" font-size="16" letter-spacing="6">DEVELOPER COMMUNITY / EST. 2026</text>
+    <text x="600" y="157" fill="url(#metal)" font-size="78" font-weight="700" letter-spacing="8">NINETON9</text>
+    <text x="600" y="204" fill="#e1f4ff" font-size="21" letter-spacing="3">ENGINEER THE EXTRAORDINARY.</text>
+    <text x="600" y="242" fill="#a5c7df" font-size="15" letter-spacing="1.5">BUILD WITH PURPOSE. ENGINEER WITH PRECISION. GROW TOGETHER.</text>
+  </g>
+  <path d="M430 270h340" stroke="#48b8ed" stroke-width="2" opacity=".85"/>
+</svg>
